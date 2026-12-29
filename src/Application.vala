@@ -53,15 +53,6 @@ public class Captive.Application : Gtk.Application {
         Granite.init ();
         Adw.init ();
 
-        var granite_settings = Granite.Settings.get_default ();
-        var gtk_settings = Gtk.Settings.get_default ();
-
-        gtk_settings.gtk_application_prefer_dark_theme = granite_settings.prefers_color_scheme == DARK;
-
-        granite_settings.notify["prefers-color-scheme"].connect (() => {
-            gtk_settings.gtk_application_prefer_dark_theme = granite_settings.prefers_color_scheme == DARK;
-        });
-
         var quit_action = new SimpleAction ("quit", null);
         quit_action.activate.connect (() => {
             if (active_window != null) {
@@ -97,6 +88,9 @@ public class Captive.Application : Gtk.Application {
     }
 
     public static int main (string[] args) {
+        Environment.set_application_name ("captive-login");
+        Environment.set_prgname ("captive-login");
+
         var application = new Captive.Application ();
 
         return application.run (args);

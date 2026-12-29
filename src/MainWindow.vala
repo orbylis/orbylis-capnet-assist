@@ -34,7 +34,7 @@ public class Captive.MainWindow : Gtk.ApplicationWindow {
             wrap = true,
             wrap_mode = WORD_CHAR
         };
-        popover_label.add_css_class (Granite.STYLE_CLASS_H3_LABEL);
+        popover_label.add_css_class ("title-3");
 
         cert_subject = new Granite.HeaderLabel ("");
 
@@ -50,7 +50,7 @@ public class Captive.MainWindow : Gtk.ApplicationWindow {
         };
 
         var cert_box = new Gtk.Box (VERTICAL, 3);
-        cert_box.add_css_class (Granite.STYLE_CLASS_VIEW);
+        cert_box.add_css_class ("view");
         cert_box.append (cert_subject);
         cert_box.append (cert_issuer);
         cert_box.append (cert_expiry);
@@ -81,7 +81,7 @@ public class Captive.MainWindow : Gtk.ApplicationWindow {
         cert_button.add_css_class ("titlebutton");
 
         title_label = new Gtk.Label (_("Log in"));
-        title_label.add_css_class (Granite.STYLE_CLASS_TITLE_LABEL);
+        title_label.add_css_class ("title");
 
         var header_box = new Gtk.Box (HORIZONTAL, 6);
         header_box.append (cert_button);
@@ -109,7 +109,6 @@ public class Captive.MainWindow : Gtk.ApplicationWindow {
         box.append (tabview);
 
         child = box;
-        title = _("Captive Network Assistant");
 
         tabview.notify["selected-page"].connect (() => {
             var webview = (TabbedWebView) tabview.get_selected_page ().child;
@@ -137,7 +136,7 @@ public class Captive.MainWindow : Gtk.ApplicationWindow {
         if (web_view.security == SECURE) {
             popover_label.css_classes = {"success"};
         } else {
-            popover_label.css_classes = {Granite.STYLE_CLASS_WARNING};
+            popover_label.css_classes = {"warning"};
         }
 
         popover_image.icon_name = cert_button.icon_name.replace ("-symbolic", "");

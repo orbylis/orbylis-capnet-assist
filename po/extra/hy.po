@@ -7,27 +7,24 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-15 07:28+0900\n"
-"PO-Revision-Date: 2026-11-13 20:04+0000\n"
-"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
-"Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
-"capnet-assist-extra/hy/>\n"
+"POT-Creation-Date: 2025-08-12 20:08+0000\n"
+"PO-Revision-Date: 2016-10-10 12:53-0700\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: none\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.5\n"
 
 #: data/capnet-assist.metainfo.xml.in:10
-#: data/io.elementary.capnet-assist.desktop.in:2
+#: data/io.elementary.capnet-assist.desktop.in:3
 msgid "Captive Network Assistant"
-msgstr "Մուտքի ցանցի օգնական"
+msgstr ""
 
 #: data/capnet-assist.metainfo.xml.in:11
-#: data/io.elementary.capnet-assist.desktop.in:5
+#: data/io.elementary.capnet-assist.desktop.in:6
 msgid "Connect to captive network portals"
-msgstr "Միացում ցանցի մուտքի էջերին"
+msgstr ""
 
 #: data/capnet-assist.metainfo.xml.in:13
 msgid ""
@@ -35,46 +32,42 @@ msgid ""
 "trains—with ease. Captive Network Assistant automatically opens to help you "
 "get connected."
 msgstr ""
-"Հեշտությամբ մուտք գործեք ցանցի մուտքի էջեր՝ օրինակ սրճարանների, "
-"օդանավակայանների և գնացքների Wi-Fi ցանցերում։ Մուտքի ցանցի օգնականն ավտոմատ "
-"բացվում է՝ օգնելու Ձեզ միանալ։"
 
 #: data/capnet-assist.metainfo.xml.in:42
 msgid "elementary, Inc."
-msgstr "elementary, Inc."
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:51 data/capnet-assist.metainfo.xml.in:59
-#: data/capnet-assist.metainfo.xml.in:68 data/capnet-assist.metainfo.xml.in:78
-#: data/capnet-assist.metainfo.xml.in:92 data/capnet-assist.metainfo.xml.in:104
-#: data/capnet-assist.metainfo.xml.in:113
-#: data/capnet-assist.metainfo.xml.in:122
+#: data/capnet-assist.metainfo.xml.in:51 data/capnet-assist.metainfo.xml.in:60
+#: data/capnet-assist.metainfo.xml.in:70 data/capnet-assist.metainfo.xml.in:84
+#: data/capnet-assist.metainfo.xml.in:96 data/capnet-assist.metainfo.xml.in:105
+#: data/capnet-assist.metainfo.xml.in:114
 msgid "Updated translations"
-msgstr "Թարմացված թարգմանություններ"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:67
+#: data/capnet-assist.metainfo.xml.in:59
 msgid "Add CTRL+Q quit shortcut"
-msgstr "Ավելացվել է CTRL+Q դյուրանցում դուրս գալու համար"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:76
+#: data/capnet-assist.metainfo.xml.in:68
 msgid "Update to elementary runtime 8"
-msgstr "Թարմացում elementary-ի կատարման միջավայր 8-ին"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:77
+#: data/capnet-assist.metainfo.xml.in:69
 msgid "Performance improvements"
-msgstr "Արտադրողականության բարելավումներ"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:91
+#: data/capnet-assist.metainfo.xml.in:83
 msgid "Update to elementary runtime 7.2"
-msgstr "Թարմացում elementary-ի կատարման միջավայր 7.2-ին"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:103
+#: data/capnet-assist.metainfo.xml.in:95
 msgid "Update to elementary runtime 7.1"
-msgstr "Թարմացում elementary-ի կատարման միջավայր 7.1-ին"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:112
+#: data/capnet-assist.metainfo.xml.in:104
 msgid "Update to elementary runtime 7"
-msgstr "Թարմացում elementary-ի կատարման միջավայր 7-ին"
+msgstr ""
 
-#: data/capnet-assist.metainfo.xml.in:121
+#: data/capnet-assist.metainfo.xml.in:113
 msgid "Update to elementary runtime 6.1"
-msgstr "Թարմացում elementary-ի կատարման միջավայր 6.1-ին"
+msgstr ""
